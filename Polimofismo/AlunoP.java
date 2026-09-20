@@ -1,4 +1,4 @@
-package Polimofismo;
+
 
 public class AlunoP extends PessoaP {
     
@@ -15,7 +15,7 @@ public class AlunoP extends PessoaP {
     public Double getMedia(){
         return media;
     }
-    public boolean PassouMedia(int media){
+    public boolean passouMedia(){
         return media >= 7;
     }
 }

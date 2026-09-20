@@ -1,4 +1,4 @@
-package Polimofismo;
+
 
 public class CoordenadorP extends PessoaP {
     
@@ -8,9 +8,12 @@ public class CoordenadorP extends PessoaP {
         super(nome, idade);
     }
     public void setSetor(String setor){
-        this.setor = setor;
+        this.setor = setor ;
     }
     public String getSetor(){
         return setor;
+    }
+    public void administra(){
+        System.out.println( getNome() + " administra o setor " + getSetor());
     }
 }

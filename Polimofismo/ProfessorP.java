@@ -1,4 +1,4 @@
-package Polimofismo;
+
 
 public class ProfessorP extends PessoaP {
 
@@ -11,7 +11,10 @@ public class ProfessorP extends PessoaP {
     public void setDiscpl(String discpl){
         this.discpl = discpl;
     }
-    public String getNome(){
+    public String getDiscpl(){
         return discpl;
+    }
+    public void lecionar(){
+        System.out.println(getNome() + "está nessa disciplina"+ getDiscpl());
     }
 }

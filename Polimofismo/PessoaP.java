@@ -1,4 +1,3 @@
-package Polimofismo;
 
 public class PessoaP{
 
